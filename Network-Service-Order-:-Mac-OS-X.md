@@ -23,3 +23,8 @@ Finally, if you are wanting to edit the sudoers file then the following links sh
 * [How to Add a Standard User to the /etc/sudoers File in Mac OS X](http://humandecisionrequired.com/?p=76)
 
 The above links will provide some tips on editing the sudoers file. Settings will depend upon what you are trying to achive and what balance of security you are happy with on your system.
+
+Example of modifications to shudders to allow a user <username> to run network setup without a password :
+    # networksetup changes (no password)
+    username            ALL = (ALL) NOPASSWD: /usr/sbin/networksetup
+
