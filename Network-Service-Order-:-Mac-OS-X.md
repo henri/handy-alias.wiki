@@ -26,6 +26,5 @@ The above links will provide some tips on editing the sudoers file. Settings wil
 
 Example of modifications to sudoers file to allow a user <username> to run network setup without a password (always use visudo) :
 
-`# networksetup changes (no password)`
-
-`username            ALL = (ALL) NOPASSWD: /usr/sbin/networksetup`
+```# networksetup changes (no password)
+username            ALL = (ALL) NOPASSWD: /usr/sbin/networksetup```
