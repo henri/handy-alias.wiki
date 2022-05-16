@@ -7,9 +7,9 @@ The code below may be used to build an Apple Script application to switch the ne
 >network_service_order_priority_airport"<br>
 >do shell script command<br>
 
-# Mountain Lion (10.8) notes
+# Running macOS 10.8 or later (eg. Mountain Lion macOS 10.8, Monterey macOS 12.x)
 
-10.8 features stricter security than previous versions of OS X. As such, it will prompt you every time for a user name and password. If entering a password every time is a problem for you then you may wish to use the 'sudo' in order to enter your password less (or not at all - could be dangerous).
+10.8 and later features stricter security than previous versions of macOS. As such, it will prompt you every time for a user name and password. If entering a password every time is a problem for you then you may wish to use the 'sudo' in order to enter your password less (or not at all - could be dangerous).
 
 Basically, if you want to take such an approach you will need to add sudo to the alias commands. An example is listed below : 
 
@@ -20,9 +20,10 @@ Above is a snippet showing where to place the sudo command into the alias comman
 Finally, if you are wanting to edit the sudoers file then the following links should be helpful. Take extreme care when editing this file and always use the visudo command to edit the file.
 
 * [Prevent password popup everytime for changing network configuration in os x](http://superuser.com/questions/454560/how-to-prevent-password-popup-everytime-for-changing-network-configuration-in-os)
-* [How to Add a Standard User to the /etc/sudoers File in Mac OS X](http://humandecisionrequired.com/?p=76)
+* [How to add a standard user to the /etc/sudoers file in Mac OS X](http://humandecisionrequired.com/?p=76)
+* [Using visudo -f /etc/sudoers.d/username - user specific sudoers files](https://apple.stackexchange.com/questions/257813/enable-sudo-without-a-password-on-macos)
 
-The above links will provide some tips on editing the sudoers file. Settings will depend upon what you are trying to achive and what balance of security you are happy with on your system.
+The above links will provide some tips on editing the sudoers file. Settings will depend upon what you are trying to achieve and what balance of security you are happy with on your system.
 
 Example of modifications to sudoers file to allow a user <username> to run network setup without a password (always use visudo) :
 
