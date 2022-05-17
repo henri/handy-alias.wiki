@@ -23,7 +23,7 @@ Finally, if you are wanting to edit the sudoers file then the following links sh
 * [How to add a standard user to the /etc/sudoers file in Mac OS X](http://humandecisionrequired.com/?p=76)
 * [Using visudo -f /etc/sudoers.d/username - user specific sudoers files](https://apple.stackexchange.com/questions/257813/enable-sudo-without-a-password-on-macos) 
 
-_Note that actually you can create any kind of sub-sudo file to be loaded - setting it specific to users is just an example._
+_Note : You may use the /etc/sudoers.d/ directory to create any kind of sub-sudo file which will be loaded - setting it specific to user(s) is just an example._
 
 The above links will provide some tips on editing the sudoers file. Settings will depend upon what you are trying to achieve and what balance of security you are happy with on your system.
 
