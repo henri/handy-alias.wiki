@@ -9,7 +9,7 @@ The code below may be used to build an Apple Script application to switch the ne
 
 # Running macOS 10.8 or later
 
-Apples operating systems starting with macOS 10.8 (eg. Mountain Lion macOS 10.8, Monterey macOS 12.x) features stricter security than previous versions of macOS. As such, it will prompt you every time for a user name and password. If entering a password every time is a problem for you then you may wish to use the 'sudo' in order to enter your password less (or not at all - could be dangerous).
+Apples operating systems starting with macOS 10.8 (eg. Mountain Lion macOS 10.8, Monterey macOS 12.x) features stricter security than previous versions of macOS. As such, it will prompt you every time for a user name and password. If entering a password every time is a problem for you then you may wish to use 'sudo' (superuser do) in order to enter your password less (or not enter a password - could be dangerous).
 
 Basically, if you want to take such an approach you will need to add sudo to the alias commands. An example is listed below : 
 
