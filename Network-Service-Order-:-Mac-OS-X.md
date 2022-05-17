@@ -17,7 +17,7 @@ Basically, if you want to take such an approach you will need to add sudo to the
 
 Above is a snippet showing where to place the sudo command into the alias command.
 
-Finally, if you are wanting to edit the sudoers file then the following links should be helpful. Take extreme care when editing this file and always use the visudo command to edit the file.
+Should you are want to edit the sudoers file or create sub-sudo files (/etc/sudoers.d), then the following links should be helpful. Take extreme care when editing this file and always use the visudo command to edit the file.
 
 * [Prevent password popup everytime for changing network configuration in os x](http://superuser.com/questions/454560/how-to-prevent-password-popup-everytime-for-changing-network-configuration-in-os)
 * [How to add a standard user to the /etc/sudoers file in Mac OS X](http://humandecisionrequired.com/?p=76)
